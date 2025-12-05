@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="Aura:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Aura_jar</output-path>
+    <root id="archive" name="Aura.jar">
+      <element id="module-output" name="Aura" />
+    </root>
+  </artifact>
+</component>
